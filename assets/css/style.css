@@ -405,3 +405,7 @@ html,body{overflow-x:clip}
 @media(max-width:900px){.gcard{background:rgba(255,255,255,.95);backdrop-filter:none;-webkit-backdrop-filter:none}.pin .nm{background:rgba(255,255,255,.93);backdrop-filter:none;-webkit-backdrop-filter:none}}
 
 /* content-visibility:auto was removed from sections: its 1100px placeholder height made "Let's talk" and other #links stop short of their target on phones */
+
+/* Skip link: hidden until a keyboard user tabs to it */
+.skip{position:absolute;left:12px;top:-60px;z-index:200;padding:10px 16px;border-radius:10px;background:var(--ink);color:#fff;font-size:14px;font-weight:600}
+.skip:focus{top:12px}
